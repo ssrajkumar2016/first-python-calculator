@@ -1,0 +1,12 @@
+---
+applications:
+- name: first-python-calculator
+  memory: 128M
+  instances: 1
+  buildpack: python_buildpack
+  command: python app.py
+  env:
+    FLASK_APP: app.py
+    FLASK_ENV: production
+    PYTHONUNBUFFERED: 1
+  services: []
